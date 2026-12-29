@@ -1,0 +1,32 @@
+body {
+  background-color: #fefeff;
+  color: #2B1A1C;
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 0 24px;
+}
+
+img {
+  width: 100%;
+}
+
+h1, h2, a {
+  color: #8f084b;
+}
+
+h2 {
+    margin-top: 48px;
+}
+
+.star {
+    color: #8f084b;
+    font-size: 0.6em;
+}
+
